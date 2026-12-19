@@ -49,3 +49,5 @@ int main(){
         solve();
     }
 }
+
+// JOI final 2010/2011 A - Planetary Exploration

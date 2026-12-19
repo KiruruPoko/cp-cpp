@@ -19,12 +19,12 @@ void solve(){
     vector<ll> Rm(n + 2);
     vector<ll> RM(n + 2);
     Lm[0] = LM[0] = 0; 
-    for (int i = 0; i <= n; i++){
-        Lm[i + 1] = min(Lm[i], p[i]);
+    for (int i = 0; i <= n; i++){ // prefix
+        Lm[i + 1] = min(Lm[i], p[i]); 
         LM[i + 1] = max(LM[i], p[i]);
     }
     Rm[n] = RM[n] = p[n];
-    for (int i = n - 1; i >= 0; --i){
+    for (int i = n - 1; i >= 0; --i){ // suffix
         Rm[i] = min(Rm[i + 1], p[i]);
         RM[i] = max(RM[i + 1], p[i]);
     }

@@ -34,3 +34,5 @@ int main(){
         cout << A[pos].s << '\n';
     }
 }
+
+// JOI final 2021/2022 A - Intercastellar

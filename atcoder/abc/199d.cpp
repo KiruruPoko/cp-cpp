@@ -68,3 +68,5 @@ int main(){
         solve();
     }
 }
+
+// 20 / (sqrt(19) * sqrt(42))

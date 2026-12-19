@@ -22,3 +22,5 @@ int main(){
         std::cout << ans << '\n';
     }
 }
+
+// JOI final 2016/2017 A - Stove
