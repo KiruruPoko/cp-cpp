@@ -6,26 +6,31 @@ typedef long long ll;
 typedef pair<int, int> pii; 
 typedef pair<ll, ll> pll;
 
+// brute force  
 void solve(){
     int n, cur; 
     cin >> n >> cur;
-    cur--; 
+    cur; 
     string s; 
     cin >> s; 
     int ht = 0;
     for (int i = 0; i < n; i++){
         if (s[i] == '#') ht++;
     }
+    s.insert(0, 1, 'X');
+    s.push_back('X');
     int dir = 1;
     int ans = 0;
     while (ht != 0){
         cur += dir; 
-        if (cur == '#'){
+        if (s[cur] == '#'){
             s[cur] = '.';
             ht--;
             dir *= -1; 
         }
-        if (cur == 'X') dir *= -1;
+        if (s[cur] == 'X') {
+            dir *= -1;
+        }
         ans++;
     }
     cout << ans << '\n';
